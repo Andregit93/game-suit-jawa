@@ -1,0 +1,22 @@
+.area-computer, .area-player {
+    background-color: #f8f9fa;
+    border-radius: 20px;
+    padding: 30px;
+}
+.img-pil {
+    font-size: 4rem; /* Menggunakan Emoji sebagai gambar */
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.img-pil:hover {
+    transform: scale(1.2);
+}
+.info-hasil {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+}
+.score-board {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
